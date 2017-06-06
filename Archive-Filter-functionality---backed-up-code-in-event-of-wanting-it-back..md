@@ -1,4 +1,4 @@
-ARCHIVE.JS
+ARCHIVE.JS SNIPPETS
 ```
 // set variables for HTML elements
 var platformDropDown = document.getElementById("platform-dropdown");
@@ -12,7 +12,7 @@ function onArchiveLoad() {
   populateArchive(); // populate the Archive page
 }
 
-..........
+..............
 
 // show the archive list and filter box, with fade-in animation
 var archiveList = document.getElementById('archive-list');
@@ -105,7 +105,7 @@ else {
 }
 ```
 
-ARCHIVE.HANDLEBARS
+ARCHIVE.HANDLEBARS SNIPPET
 
 ```
 <div id="filter-container" class="hide">
