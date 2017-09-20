@@ -1,4 +1,4 @@
-1. Request access to LocalizeJS.com for your specialist language(s). You can do this by contacting joe.brady@uk.ibm.com or george.adams@uk.ibm.com.
+1. Request access to LocalizeJS.com for your specialist language(s). You can do this by raising an issue on this repository.
 2. Follow the email instructions to create an account, then log in.
 3. Go to [https://localizejs.com/phrases](https://localizejs.com/phrases)
 4. On the left menu bar, select your language, then use the following areas:
