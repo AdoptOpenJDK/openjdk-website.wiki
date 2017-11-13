@@ -6,6 +6,7 @@
     * **In Progress:** phrases that have been marked as needing translation, but their translations have not yet been approved.
     * **Pending:** phrases that need to be reviewed - do they need translation, or are they universal terms, i.e. names?
     * **Archive:** phrases that have been marked as not needing translation.
-5. To change the existing translated text, click on it in the phrase area on the right side, type your new translation, then  click the green 'Propose' button, then the 'Publish' button that appears afterwards.
+5. Please make sure that the source phrase is in *English* as sometimes Localise is treating other languages as the canonical source (which is wrong).
+6. To change the existing translated text, click on it in the phrase area on the right side, type your new translation, then  click the green 'Propose' button, then the 'Publish' button that appears afterwards.
 
 Alternatively, you can use the WYSIWYG editor here: [http://localizejs.com/editor](http://localizejs.com/editor) - this area displays the website visually, which some translators might prefer. Just click on a phrase to make it appear on the left-hand side, where you can edit the translation as before.
