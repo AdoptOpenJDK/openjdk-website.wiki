@@ -10,3 +10,13 @@
 6. To change the existing translated text, click on it in the phrase area on the right side, type your new translation, then  click the green 'Propose' button, then the 'Publish' button that appears afterwards.
 
 Alternatively, you can use the WYSIWYG editor here: [http://localizejs.com/editor](http://localizejs.com/editor) - this area displays the website visually, which some translators might prefer. Just click on a phrase to make it appear on the left-hand side, where you can edit the translation as before.
+
+## What to do if you see non English source material
+
+The library should not be detecting translated phrases. We have noticed this happening before and our engineering team is focused on a fix. In the meantime, we created a saveNewPhrasesFromSource library option you can add and default to true in the initialization code. Once you add this configuration option, it will not be retroactive but moving forward should not pull in translated content. Here is an example:
+
+Localize.initialize({    
+     key: 'YOUR PROJECT KEY',    
+     rememberLanguage: true,    
+     saveNewPhrasesFromSource: true,  
+});
